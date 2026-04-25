@@ -1,0 +1,6 @@
+.venv-odrive051/
+__pycache__/
+*.pyc
+data/*.json
+data/*.csv
+*.log
